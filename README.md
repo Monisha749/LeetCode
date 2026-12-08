@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Monisha749/LeetCode/tree/master/0050-powx-n) |
 | [0728-self-dividing-numbers](https://github.com/Monisha749/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Monisha749/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Simulation
@@ -207,5 +208,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Monisha749/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Monisha749/LeetCode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
